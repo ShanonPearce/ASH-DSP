@@ -19,7 +19,7 @@
       "filename": "ash_hrir_catalogue.db",
       "url": "https://raw.githubusercontent.com/ShanonPearce/ASH-DSP/refs/heads/main/resources/databases/ash_hrir_catalogue.db",
       "url_alternative": "https://drive.google.com/uc?export=download&id=19-6bkDvU2Y17GrUn3Gz8dkRHaSYSTUBa",
-      "remote_version": "1.0.0"
+      "remote_version": "1.0.1"
     },
     {
       "name": "ash_room_catalogue",
